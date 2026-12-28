@@ -16,4 +16,9 @@
 - Split the book list into Title and Author columns (90 books)
 - Fixed 3 book titles so all 90 books matched an author in Products
 
+### Data Modeling
+- Connected Store Locations and Products to Store Sales
+- Created a Dates table with a Month Start column for monthly trends
+- Connected Dates to Store Sales by transaction date
+
 ## Key Findings
