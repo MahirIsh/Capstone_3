@@ -8,4 +8,12 @@
 - Created the Power BI report file
 - Wrote the first draft of the README
 
+### Data Cleaning
+- Loaded Store Sales, Store Locations, and Products into Power Query
+- Standardized MA and ME to full state names and filtered to the 4 Northeast states (49 stores)
+- Removed the Category column from Store Sales because it had errors, and used the one in Products instead
+- Filtered Store Sales to Northeast stores with an inner merge (182,914 rows)
+- Split the book list into Title and Author columns (90 books)
+- Fixed 3 book titles so all 90 books matched an author in Products
+
 ## Key Findings
