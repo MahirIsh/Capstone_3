@@ -35,3 +35,10 @@
 - Resized and lined up the visuals on both pages
 
 ## Key Findings
+- Northeast in-store sales totaled $24.24M from 2022 to 2025
+- Sales grew 32% in 2023, stayed flat in 2024, and jumped 38% in 2025 to $8.10M
+- October 2025 was the highest month at $981K, up 43% from September
+- Technology & Accessories made up 70% of sales and 81% of the growth in 2025
+- Textbooks were the only category that fell in 2025, down about 5%
+- Maryland made up 47% of sales, and the North Harford store alone made up 36% of the region
+- Harry Potter and the Sorcerer's Stone was the top-selling general book at $12,493.44
