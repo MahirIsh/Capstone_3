@@ -21,4 +21,16 @@
 - Created a Dates table with a Month Start column for monthly trends
 - Connected Dates to Store Sales by transaction date
 
+## December 29, 2026
+
+### Report Visuals
+- Created a Total Sales measure ($24,237,526.98 for the Northeast)
+- Built a line chart of monthly sales, a bar chart by category, and a donut chart by state
+- Built a top 10 books table with authors, excluding textbooks
+
+### Report Layout
+- Added a header to each page
+- Added a year slicer to the Sales Overview page
+- Resized and lined up the visuals on both pages
+
 ## Key Findings
