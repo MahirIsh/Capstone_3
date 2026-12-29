@@ -27,6 +27,7 @@
 - Created a Total Sales measure ($24,237,526.98 for the Northeast)
 - Built a line chart of monthly sales, a bar chart by category, and a donut chart by state
 - Built a top 10 books table with authors, excluding textbooks
+- Built a column chart comparing fiction and non-fiction book sales
 
 ### Report Layout
 - Added a header to each page
